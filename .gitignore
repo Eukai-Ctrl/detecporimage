@@ -1,0 +1,40 @@
+# ===== PYTHON =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ===== CONDA & ENVIRONMENTS =====
+.env
+*.yml
+*.yaml
+environment.yml
+.env/
+.conda/
+.venv/
+*.bak
+
+# ===== IDE & EDITOR FILES =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== DATA & TEMP FILES =====
+data/
+drive_sync/
+*.db
+*.csv
+*.xlsx
+*.zip
+*.tar
+*.json
+output/
+results/
+tmp/
+temp/
+
+# ===== SYSTEM FILES =====
+.DS_Store
+Thumbs.db
+desktop.ini
